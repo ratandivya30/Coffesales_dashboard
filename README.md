@@ -43,7 +43,7 @@ The dashboard uses Pivot Tables, Pivot Charts, and interactive slicers to transf
 
 ## 📂 Project Files
 
-- `Coffee_Sales_Dashboard.xlsx` – Main Excel dashboard.
+- `coffeshop_dashboard.xlsx` – Main Excel dashboard.
 - `images/coffee-sales-dashboard.png` – Dashboard screenshot.
 
 ## 📚 Skills Demonstrated
