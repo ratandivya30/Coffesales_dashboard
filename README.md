@@ -1,18 +1,12 @@
-# ☕ Coffee Sales Dashboard | Excel
+# ☕ Coffee Sales Dashboard | Microsoft Excel
 
 ## 📌 Project Overview
-An interactive Coffee Sales Dashboard developed using Microsoft Excel to analyze sales performance, customer behavior, and coffee product trends.
 
-The dashboard uses Pivot Tables, Pivot Charts, and interactive slicers to transform raw sales data into meaningful business insights.
+An interactive Coffee Sales Dashboard created using Microsoft Excel to analyze sales performance, customer behavior, and coffee product trends.
 
-## 🎯 Project Objectives
-- Analyze coffee sales trends over time.
-- Compare sales across different coffee roast types.
-- Identify top-performing countries.
-- Analyze the top 5 customers.
-- Explore sales data using interactive filters.
+This project uses Pivot Tables, Pivot Charts, and interactive slicers to transform raw sales data into meaningful business insights.
 
-## 🛠️ Tools Used
+## 🛠️ Tools & Technologies
 - Microsoft Excel
 - Pivot Tables
 - Pivot Charts
@@ -20,43 +14,59 @@ The dashboard uses Pivot Tables, Pivot Charts, and interactive slicers to transf
 - Data Cleaning
 - Data Visualization
 
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| [Coffee Sales Dashboard](coffeshop_dashboard.xlsx) | Interactive Excel dashboard |
+| [Coffee Orders Dataset](coffeeOrdersData.xlsx) | Raw dataset used for analysis |
+| [Dashboard Screenshot](coffee-sales-dashboard.png) | Dashboard preview |
+
 ## 📊 Dashboard Preview
 
-![Coffee Sales Dashboard](images/coffee-sales-dashboard.png)
+![Coffee Sales Dashboard](coffee-sales-dashboard.png)
 
 ## ✨ Dashboard Features
 
-- Sales trends over time (2019–2022).
-- Sales analysis by country.
-- Top 5 customers based on sales.
-- Roast type filtering (Dark, Light, Medium).
-- Coffee size filtering.
-- Loyalty card filtering.
-- Interactive order date timeline.
+**1. Total Sales Over Time**
+- Analyzes sales trends from 2019 to 2022.
+- Compares Arabica, Excelsa, Liberica, and Robusta coffee sales.
+
+**2. Sales by Country**
+- Compares sales across the United States, Ireland, and the United Kingdom.
+
+**3. Top 5 Customers**
+- Identifies the top five customers based on sales.
+
+**4. Interactive Filters**
+- Order Date Timeline
+- Roast Type (Dark, Light, Medium)
+- Coffee Size
+- Loyalty Card (Yes/No)
 
 ## 📈 Key Insights
 
-- The United States records the highest sales among the displayed countries.
-- Ireland and the United Kingdom also contribute to overall sales.
-- The dashboard compares four coffee roast types: Arabica, Excelsa, Liberica, and Robusta.
-- Customer sales performance can be explored through the Top 5 Customers chart.
+- The United States has the highest sales among the displayed countries.
+- Ireland and the United Kingdom also contribute to total sales.
+- Sales trends vary across different coffee roast types.
+- The dashboard highlights the five highest-selling customers.
 
-## 📂 Project Files
-
-- `coffeshop_dashboard.xlsx` – Main Excel dashboard.
-- `images/coffee-sales-dashboard.png` – Dashboard screenshot.
+## 🎯 Project Objectives
+- Analyze coffee sales performance.
+- Identify sales trends over time.
+- Compare country-wise sales.
+- Understand customer purchasing patterns.
+- Build an interactive Excel dashboard.
 
 ## 📚 Skills Demonstrated
-
-- Data Analysis
-- Microsoft Excel
-- Pivot Tables and Pivot Charts
-- Interactive Dashboard Development
+- Data Analysis using Excel
+- Pivot Table Creation
+- Pivot Chart Development
+- Interactive Dashboard Design
 - Data Visualization
 - Business Insights
 
 ## 👩‍💻 Author
 
-RATAN DIVYA
+ratan divya
 
-Aspiring Data Analyst | Excel | SQL | Python | Power BI
