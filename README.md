@@ -20,12 +20,7 @@ This project uses Pivot Tables, Pivot Charts, and interactive slicers to transfo
 |---|---|
 | [Coffee Sales Dashboard](coffeshop_dashboard.xlsx) | Interactive Excel dashboard |
 | [Coffee Orders Dataset](coffeeOrdersData.xlsx) | Raw dataset used for analysis |
-| Coffesales_dashboard
-/Screenshot 2026-12-04 185934.png| Dashboard preview |
 
-## 📊 Dashboard Preview
-
-![Coffee Sales Dashboard](coffee-sales-dashboard.png)
 
 ## ✨ Dashboard Features
 
