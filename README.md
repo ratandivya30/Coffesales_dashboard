@@ -62,7 +62,5 @@ This project uses Pivot Tables, Pivot Charts, and interactive slicers to transfo
 - Data Visualization
 - Business Insights
 
-## 👩‍💻 Author
 
-ratan divya
 
